@@ -1,0 +1,7 @@
+# robots.txt for https://missionctrl.team
+# Allow everything except the contact-form API.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://missionctrl.team/sitemap-index.xml
