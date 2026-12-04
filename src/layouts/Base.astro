@@ -50,6 +50,9 @@ const ogImage = new URL('/images/og-image.png', Astro.site);
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;600;700&display=swap"
     />
+
+    <!-- Counterscale tracker: served by our own Worker; no SRI hash because tracker.js changes on every Counterscale upgrade -->
+    <script is:inline id="counterscale-script" data-site-id="missionctrl" src="https://stats.michaelbarnes.xyz/tracker.js" defer></script> <!-- nosemgrep: html.security.audit.missing-integrity.missing-integrity -->
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
